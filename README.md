@@ -17,7 +17,7 @@ This project sets up a **system monitoring solution** on an **AWS EC2 instance**
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/telegram-system-monitor.git
+git clone https://github.com/juhisinha422/Telegram_Integrated_System_Monitor_on_AWS_EC2.git
 cd telegram-system-monitor
 ```
 
