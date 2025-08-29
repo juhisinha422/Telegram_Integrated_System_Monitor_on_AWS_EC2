@@ -1,0 +1,42 @@
+✅ Steps to Get Your Telegram Bot Token:
+
+Open Telegram (on your phone or desktop).
+
+Search for @BotFather and open the chat.
+
+Start a conversation with BotFather (click Start or type /start).
+
+Create a new bot by typing:
+
+/newbot
+
+
+Follow the prompts:
+
+Give your bot a name (this is what users will see).
+
+Choose a username for your bot (must end in "bot", e.g., mycoolbot).
+
+After that, BotFather will reply with your bot token, which looks like:
+
+123456789:ABCdefGHIjkLMNOPQrstuvWXYz1234567890
+
+
+===============
+
+git clone https://github.com/juhisinha422/Telegram_Integrated_System_Monitor_on_AWS_EC2.git
+   ls
+   cd Telegram_Integrated_System_Monitor_on_AWS_EC2/
+   ls
+   sudo apt update
+   sudo apt install python3-pip
+   ls
+   vi telegram_system_monitor.py
+   python telegram_system_monitor.py
+   sudo apt install python-is-python3
+   python telegram_system_monitor.py
+   sudo apt update
+   sudo apt install python3-psutil python3-requests
+   python3 telegram_system_monitor.py
+   nohup python telegram_system_monitor.py &
+ 
